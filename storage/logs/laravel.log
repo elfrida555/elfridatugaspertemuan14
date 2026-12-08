@@ -1,0 +1,19 @@
+[2026-11-28 14:36:29] local.ERROR: Command "routes" is not defined.
+
+Did you mean one of these?
+    route:cache
+    route:clear
+    route:list {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"routes\" is not defined.
+
+Did you mean one of these?
+    route:cache
+    route:clear
+    route:list at C:/laragon/www/elfridamentari11/vendor/symfony/console/Application.php:760)
+[stacktrace]
+#0 C:/laragon/www/elfridamentari11/vendor/symfony/console/Application.php(299): Symfony/Component/Console/Application->find('routes')
+#1 C:/laragon/www/elfridamentari11/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#2 C:/laragon/www/elfridamentari11/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(205): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#3 C:/laragon/www/elfridamentari11/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#4 C:/laragon/www/elfridamentari11/artisan(16): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#5 {main}
+"} 
